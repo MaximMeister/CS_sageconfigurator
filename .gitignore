@@ -1,0 +1,14 @@
+# Build & Deploy
+build/
+deploy/
+
+# Editor / OS
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Qt / CopperSpice Autogen
+moc_*.cpp
+*.moc
+
